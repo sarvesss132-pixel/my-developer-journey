@@ -62,7 +62,8 @@ DAY 3
     link -> in the HTML connects the two files. rel="stylesheet" says what the file is, and href says where it lives. Like img -> it has no closing tag, and it uses a forward slash for paths if you ever put the CSS in a folder.
 
 - CSS: [Always ends with a semi-colon symbol else the CSS fails to run]
-- font-family, background-color, color.  [When 2 rules are mentioned for the same tag in a CSS file, the more specific a tag wins the battle(SPECIFICITY)]
+    - Silent Failures -> semicolon missing, misspelled property and "link" tag in HTML code, leads to silent failures.
+    - font-family, background-color, color.  [When 2 rules are mentioned for the same tag in a CSS file, the more specific a tag wins the battle(SPECIFICITY)]
     - body/header/footer/main {} -> Called as selector. It says which part of the page to style.
         - The curly braces { } hold the styling rules for that selector.
     - font-family:  font-family is the property, meaning what to change.
@@ -70,7 +71,8 @@ DAY 3
     - "body/header/footer/main h1 { ... }" -> styles only the main heading in the tags mentioned only.
 
     - "img { width: 200px; height: 200px; }" -> modifies the image size to be displayed in the page.     
-    - Padding(padding: 20px 60px) -> Works as a FRAME for the entire tag it is mentioned in[Padding is space inside a box]  [20 and 60 represents the HORIZONTAL and VERTICAL SPACES]
+    - Padding(padding: 20px 60px) -> Works as a FRAME for the entire tag it is mentioned in[Padding is space inside a box]  
+        - [20(1st value) represents the VERTICAL(Top and Bottom) and 60(2nd value) represents the HORIZONTAL(Left and Right)]
     - Margin(margin-bottom: 30 px) -> Margin is space covering outside the padding. [padding is steel box and margin is the box covering the steel box when delivered]
     - Align text(text-align: center) -> Aligns the content(image and text) in the tag used.        
     - "border-radius: 50%" -> Changes the border radius of the image.
