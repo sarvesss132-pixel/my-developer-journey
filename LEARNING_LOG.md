@@ -62,7 +62,7 @@ DAY 3
     link -> in the HTML connects the two files. rel="stylesheet" says what the file is, and href says where it lives. Like img -> it has no closing tag, and it uses a forward slash for paths if you ever put the CSS in a folder.
 
 - CSS: [Always ends with a semi-colon symbol else the CSS fails to run]
-- font-family, background-color, color.  [When 2 rules are mentioned for the same tag in a CSS file, the more specific a tag wins the battle]
+- font-family, background-color, color.  [When 2 rules are mentioned for the same tag in a CSS file, the more specific a tag wins the battle(SPECIFICITY)]
     - body/header/footer/main {} -> Called as selector. It says which part of the page to style.
         - The curly braces { } hold the styling rules for that selector.
     - font-family:  font-family is the property, meaning what to change.
