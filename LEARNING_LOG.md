@@ -57,24 +57,24 @@ DAY 2
 DAY 3
 
 - "Copy-Item path1 path2" cmd - used to copy the same content from path 1 to path 2.
-
-- body is a selector. It says which part of the page to style. Here it means everything inside <body>.
-    The curly braces { } hold the styling rules for that selector.
-    font-family: Arial, sans-serif; is one rule. font-family is the property, meaning what to change. Arial, sans-serif is the value, meaning how to change it. The semicolon ends the rule.
-    background-color and color set the page background and the text colour. The codes like #f4f4f9 are hex colours: a way of writing a colour as numbers.
-    h1 { ... } styles only the main heading, so it sits inside the body style without conflict.
     
 -  <link rel="stylesheet" href="filename.css">
     <link> in the HTML connects the two files. rel="stylesheet" says what the file is, and href says where it lives. Like <img>, it has no closing tag, and it uses a forward slash for paths if you ever put the CSS in a folder.
 
-- CSS: 
-- font-family, background-color, color.  
-- img { width: 300px; } -> modifies the image size to be displayed in the page.     
-- Padding(padding) -> Works as a FRAME for the entire tag it is mentioned in[Padding is space inside a box].        
-- Margin(margin-bottom) -> Margin is space outside it, between this box and its neighbours.            
-- Align text(text-align: center) -> Aligns the content(image and text) in the tag used.        
-- border-radius: 50px -> Changes the border radius of the image.
-- Format Document, or press Shift + Alt + F -> corrects the CSS spacing for indentation.
+- CSS: [Always ends with a semi-colon symbol]
+- font-family, background-color, color.  [When 2 rules are mentioned for the same tag in a CSS file, the more specific a tag wins the battle]
+    - body/header/footer/main {} -> Called as selector. It says which part of the page to style.
+        - The curly braces { } hold the styling rules for that selector.
+    - font-family:  font-family is the property, meaning what to change.
+    - background-color and color -> changes the BG and color of text.
+    - "body/header/footer/main h1 { ... }" -> styles only the main heading in the tags mentioned only.
+
+    - "img { width: 200px; height: 200px; }" -> modifies the image size to be displayed in the page.     
+    - Padding(padding: 20px 60px) -> Works as a FRAME for the entire tag it is mentioned in[Padding is space inside a box]  [20 and 60 represents the HORIZONTAL and VERTICAL SPACES]
+    - Margin(margin-bottom: 30 px) -> Margin is space covering outside the padding. [padding is steel box and margin is the box covering the steel box when delivered]
+    - Align text(text-align: center) -> Aligns the content(image and text) in the tag used.        
+    - "border-radius: 50px" -> Changes the border radius of the image.
+    - Format Document, or press Shift + Alt + F -> corrects the CSS spacing for indentation.
 
 -------------------------------------------------------------------------------------------------------------------------
 
