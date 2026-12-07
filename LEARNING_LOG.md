@@ -26,7 +26,7 @@ DAY 0
 DAY 1
 
 - HTML basics: tags, attributes, headings, lists, links
-    <!DOCTYPE html> - Important tag and its importance.
+    "!DOCTYPE html" - Important tag and its importance.
     HTML tags: Head, Title, Body, Headers(1 to 6), Unordered list(ul), List(li), Paragragh(p), Anchor(a) and Hypertext Reference(href) and how to add a link which reroutes to the source of the link page
 
 - git pull: Retreives the recent changes done to a project(either a web based changeor another developer working on the same project who has commited recent changes)
@@ -40,17 +40,17 @@ DAY 1
 
 DAY 2
 
-- <header> wraps the intro area at the top of the page: your name and a short tagline.
-- <main> wraps the central content, the part the page is really about. There should be only one per page.
-- <footer> wraps the closing area at the bottom.
-- Everything is still inside <body>. These tags sit inside it and organise it.
+- header wraps the intro area at the top of the page: your name and a short tagline.
+- main wraps the central content, the part the page is really about. There should be only one per page.
+- footer wraps the closing area at the bottom.
+- Everything is still inside body. These tags sit inside it and organise it.
 
-- <div> is a generic box that says nothing about its content.
-    <header>, <main> and <footer> are labelled boxes. Screen readers use them so blind users can jump straight to the main content. Search engines use them to understand your page. And on Day 3, CSS will use them to place and style each area.
-- RULE: use a meaningful tag when one fits, and <div> only when none does. The page looks identical today, and the difference shows up later.
+- div is a generic box that says nothing about its content.
+    header, main and footer are labelled boxes. Screen readers use them so blind users can jump straight to the main content. Search engines use them to understand your page. And on Day 3, CSS will use them to place and style each area.
+- RULE: use a meaningful tag when one fits, and div only when none does. The page looks identical today, and the difference shows up later.
 
-- <img src="" alt=""> used to add images in a webpage.
-- <a href=""><img src="" alt=""></a> to make a image into a clickable link.
+- img src="" alt="" -> used to add images in a webpage.
+- "a href="">img src="" alt="">" -> to make a image into a clickable link.
 
 -------------------------------------------------------------------------------------------------------------------------
 
@@ -58,8 +58,8 @@ DAY 3
 
 - "Copy-Item path1 path2" cmd - used to copy the same content from path 1 to path 2.
     
--  <link rel="stylesheet" href="filename.css">
-    <link> in the HTML connects the two files. rel="stylesheet" says what the file is, and href says where it lives. Like <img>, it has no closing tag, and it uses a forward slash for paths if you ever put the CSS in a folder.
+-  " link rel="stylesheet" href="filename.css" "
+    link -> in the HTML connects the two files. rel="stylesheet" says what the file is, and href says where it lives. Like img -> it has no closing tag, and it uses a forward slash for paths if you ever put the CSS in a folder.
 
 - CSS: [Always ends with a semi-colon symbol]
 - font-family, background-color, color.  [When 2 rules are mentioned for the same tag in a CSS file, the more specific a tag wins the battle]
