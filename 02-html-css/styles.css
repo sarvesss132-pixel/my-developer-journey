@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #222222;
+}
+
+h1 {
+    color: #3b3bb3;
+}
+
+h2 {
+    color: #3bb371;
+}
+
+img {
+    width: 300px;
+}
+
+header {
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+
+header h1 {
+    color: aqua;
+}

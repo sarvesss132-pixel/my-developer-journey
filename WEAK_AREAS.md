@@ -25,3 +25,4 @@ Commit msg needs to be refined
 DAY 2
 
 Slash rule in HTML when adding file paths.
+alt text in img src tag.
