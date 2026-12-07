@@ -21,3 +21,7 @@ Make sure to close the Head and Body tags in correct places.
 Anchor and href tags -> How they work and how to write them.
 
 Commit msg needs to be refined
+
+DAY 2
+
+Slash rule in HTML when adding file paths.

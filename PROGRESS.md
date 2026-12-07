@@ -4,3 +4,7 @@
 - Day 0: Created GitHub repo and made my first push
 
 - Day 1: HTML basics (tags, attributes, headings, lists, links)
+
+- Day 2: header, main, footer, div, img src tags
+
+- Day 3: 

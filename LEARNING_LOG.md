@@ -49,3 +49,10 @@ DAY 2
     <header>, <main> and <footer> are labelled boxes. Screen readers use them so blind users can jump straight to the main content. Search engines use them to understand your page. And on Day 3, CSS will use them to place and style each area.
 RULE: use a meaningful tag when one fits, and <div> only when none does. The page looks identical today, and the difference shows up later.
 
+- <img src="" alt=""> used to add images in a webpage.
+    <a href=""><img src="" alt=""></a> to make a image into a clickable link.
+
+-------------------------------------------------------------------------------------------------------------------------
+
+DAY 3
+
