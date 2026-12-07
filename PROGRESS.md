@@ -7,4 +7,5 @@
 
 - Day 2: header, main, footer, div, img src tags
 
-- Day 3: 
+- Day 3: CSS styles
+

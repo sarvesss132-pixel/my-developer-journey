@@ -47,25 +47,34 @@ DAY 2
 
 - <div> is a generic box that says nothing about its content.
     <header>, <main> and <footer> are labelled boxes. Screen readers use them so blind users can jump straight to the main content. Search engines use them to understand your page. And on Day 3, CSS will use them to place and style each area.
-RULE: use a meaningful tag when one fits, and <div> only when none does. The page looks identical today, and the difference shows up later.
+- RULE: use a meaningful tag when one fits, and <div> only when none does. The page looks identical today, and the difference shows up later.
 
 - <img src="" alt=""> used to add images in a webpage.
-    <a href=""><img src="" alt=""></a> to make a image into a clickable link.
+- <a href=""><img src="" alt=""></a> to make a image into a clickable link.
 
 -------------------------------------------------------------------------------------------------------------------------
 
 DAY 3
 
-- Copy-Item path1 path2 - used to copy the same content from path 1 to path 2.
+- "Copy-Item path1 path2" cmd - used to copy the same content from path 1 to path 2.
 
 - body is a selector. It says which part of the page to style. Here it means everything inside <body>.
     The curly braces { } hold the styling rules for that selector.
     font-family: Arial, sans-serif; is one rule. font-family is the property, meaning what to change. Arial, sans-serif is the value, meaning how to change it. The semicolon ends the rule.
     background-color and color set the page background and the text colour. The codes like #f4f4f9 are hex colours: a way of writing a colour as numbers.
     h1 { ... } styles only the main heading, so it sits inside the body style without conflict.
+    
+-  <link rel="stylesheet" href="filename.css">
     <link> in the HTML connects the two files. rel="stylesheet" says what the file is, and href says where it lives. Like <img>, it has no closing tag, and it uses a forward slash for paths if you ever put the CSS in a folder.
 
-- CSS:  font-family, background-color, color, 
-    img { width: 300px;}
-    padding
-    Format Document, or press Shift + Alt + F -> corrects the CSS spacing for indentation.
+- CSS: 
+- font-family, background-color, color.  
+- img { width: 300px; } -> modifies the image size to be displayed in the page.     
+- Padding(padding) -> Works as a FRAME for the entire tag it is mentioned in[Padding is space inside a box].        
+- Margin(margin-bottom) -> Margin is space outside it, between this box and its neighbours.            
+- Align text(text-align: center) -> Aligns the content(image and text) in the tag used.        
+- border-radius: 50px -> Changes the border radius of the image.
+- Format Document, or press Shift + Alt + F -> corrects the CSS spacing for indentation.
+
+-------------------------------------------------------------------------------------------------------------------------
+

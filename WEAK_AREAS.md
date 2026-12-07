@@ -4,6 +4,8 @@ DAY 0
 - Git: add vs commit vs push (revisit on Day 3)
 - Git: Branches 
 
+-------------------------------------------------------------------------------------------------------------------------
+
 DAY 1
 - <!DOCTYPE html> -> Add this line in every HTML page in the starting.
     DOCTYPE declaration used at the beginning of an HTML document.
@@ -17,12 +19,16 @@ DAY 1
     
     With <!DOCTYPE html>, the browser uses Standards Mode, which follows modern HTML and CSS standards.
 
-Make sure to close the Head and Body tags in correct places.
-Anchor and href tags -> How they work and how to write them.
+- Make sure to close the Head and Body tags in correct places.
+- Anchor and href tags -> How they work and how to write them.
 
 Commit msg needs to be refined
+
+-------------------------------------------------------------------------------------------------------------------------
 
 DAY 2
 
 Slash rule in HTML when adding file paths.
 alt text in img src tag.
+
+-------------------------------------------------------------------------------------------------------------------------
