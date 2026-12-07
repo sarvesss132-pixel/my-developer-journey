@@ -26,6 +26,7 @@ DAY 0
 DAY 1
 
 - HTML basics: tags, attributes, headings, lists, links
+    <!DOCTYPE html> - Important tag and its importance.
     HTML tags: Head, Title, Body, Headers(1 to 6), Unordered list(ul), List(li), Paragragh(p), Anchor(a) and Hypertext Reference(href) and how to add a link which reroutes to the source of the link page
 
 - git pull: Retreives the recent changes done to a project(either a web based changeor another developer working on the same project who has commited recent changes)
@@ -36,4 +37,15 @@ DAY 1
 - start file name(along with correct file path): Runs the HTML code in a web page to display the code.
 
 -------------------------------------------------------------------------------------------------------------------------
+
+DAY 2
+
+- <header> wraps the intro area at the top of the page: your name and a short tagline.
+- <main> wraps the central content, the part the page is really about. There should be only one per page.
+- <footer> wraps the closing area at the bottom.
+- Everything is still inside <body>. These tags sit inside it and organise it.
+
+- <div> is a generic box that says nothing about its content.
+    <header>, <main> and <footer> are labelled boxes. Screen readers use them so blind users can jump straight to the main content. Search engines use them to understand your page. And on Day 3, CSS will use them to place and style each area.
+RULE: use a meaningful tag when one fits, and <div> only when none does. The page looks identical today, and the difference shows up later.
 
