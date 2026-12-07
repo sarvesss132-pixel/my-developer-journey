@@ -73,7 +73,7 @@ DAY 3
     - Padding(padding: 20px 60px) -> Works as a FRAME for the entire tag it is mentioned in[Padding is space inside a box]  [20 and 60 represents the HORIZONTAL and VERTICAL SPACES]
     - Margin(margin-bottom: 30 px) -> Margin is space covering outside the padding. [padding is steel box and margin is the box covering the steel box when delivered]
     - Align text(text-align: center) -> Aligns the content(image and text) in the tag used.        
-    - "border-radius: 50px" -> Changes the border radius of the image.
+    - "border-radius: 50%" -> Changes the border radius of the image.
     - Format Document, or press Shift + Alt + F -> corrects the CSS spacing for indentation.
 
 -------------------------------------------------------------------------------------------------------------------------
