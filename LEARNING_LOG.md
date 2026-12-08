@@ -78,5 +78,18 @@ DAY 3
     - "border-radius: 50%" -> Changes the border radius of the image.
     - Format Document, or press Shift + Alt + F -> corrects the CSS spacing for indentation.
 
+- Back ground -> "#F5F3EE"
+- Dark text color -> "#263238"
+- Calm accent color -> "#7895B2"
+
 -------------------------------------------------------------------------------------------------------------------------
 
+DAY 4
+
+- Classes: A label which is assigned to a particular tag where only that tag is affected ad not the entire page as per the CSS style mentioned in the class.
+    - Acts as a badge (class= "abc")
+    - Class names should not contain spaces in them when declaring. Instead use hypen to name the badge in them.
+    - In CSS file, declare it using a dot(.) before the badge.
+    - Follow color contrast when adding CSS styles.
+
+-------------------------------------------------------------------------------------------------------------------------

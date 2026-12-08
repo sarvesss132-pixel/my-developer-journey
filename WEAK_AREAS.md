@@ -36,5 +36,16 @@ DAY 2
 DAY 3
 
 - link rel="stylesheet" href="filename.css"
+- Look for the semicolon in every line of code in CSS file. [Missing the line due to semicolon syntax]
+
+-------------------------------------------------------------------------------------------------------------------------
+
+DAY 4
+
+- Padding
+- Margin-(top/bottom)
+- Follow color contrast when applying color to text, back ground and headers
+    - Back ground -> "#F5F3EE"
+    - Dark text color -> "#263238"
 
 -------------------------------------------------------------------------------------------------------------------------

@@ -9,3 +9,4 @@
 
 - Day 3: CSS styles
 
+- Day 4: CSS classes and badges

@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #222222;
+}
+
+h1 {
+    color: #3b3bb3;
+}
+
+.avatar {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+
+.tagline {
+    color: #4400ff;
+    font-size: larger;
+}
+
+.card {
+    background-color: #7895B2;
+    padding: 10px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+}
+
+header {
+    text-align: center;
+    background-color: #7895B2;
+    color: black;
+    padding: 20px 20px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: black;
+}
+
+main h2 {
+    
+    color: black;
+    padding: 10px 10px;
+    margin-bottom: 10px;
+}
+
+footer {
+    padding: 10px 20px;
+}
